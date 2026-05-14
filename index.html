@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <title>Sandhiya Sales Manager</title>
+    
+    <!-- Tailwind CSS via CDN kept for immediate styling guarantee -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              pinterest: {
+                red: '#E60023',
+                redHover: '#ad081b',
+                darkBg: '#111111',
+                card: '#191919',
+                hover: '#333333',
+                input: '#333333',
+                border: '#3E3E3E',
+                grayHover: '#E9E9E9'
+              }
+            },
+            borderRadius: {
+              'pin': '32px',
+            },
+            animation: {
+              'pop': 'pop 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) forwards',
+              'slide-up': 'slideUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+            },
+            keyframes: {
+              pop: {
+                '0%': { transform: 'scale(0.95)', opacity: '0' },
+                '100%': { transform: 'scale(1)', opacity: '1' },
+              },
+              slideUp: {
+                '0%': { transform: 'translateY(20px)', opacity: '0' },
+                '100%': { transform: 'translateY(0)', opacity: '1' },
+              }
+            }
+          }
+        }
+      }
+    </script>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.4",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.4/",
+    "react/": "https://esm.sh/react@^19.2.4/",
+    "react-router-dom": "https://esm.sh/react-router-dom@^7.13.0",
+    "lucide-react": "https://esm.sh/lucide-react@^0.564.0",
+    "react-dom": "https://esm.sh/react-dom@^19.2.4",
+    "vite": "https://esm.sh/vite@^7.3.1",
+    "@vitejs/plugin-react": "https://esm.sh/@vitejs/plugin-react@^5.1.4",
+    "react-easy-crop": "https://esm.sh/react-easy-crop@5.0.0",
+    "tslib": "https://esm.sh/tslib@2.6.0"
+  }
+}
+</script>
+</head>
+  <body class="bg-white text-[#111] dark:bg-[#111111] dark:text-white antialiased selection:bg-[#E60023] selection:text-white transition-colors duration-300">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
